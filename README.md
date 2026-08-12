@@ -198,5 +198,5 @@ developer tooling, and open-source projects.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/abhir-anand-015662212/)
 - 📦 [NPM](https://www.npmjs.com/package/@mifty/cli)
-- 🌐 [Portfolio](https://mifty.dev)
+- 🌐 [Portfolio](https://abhir-portfolio.vercel.app/)
 - 📧 abhiranand22@gmail.com
